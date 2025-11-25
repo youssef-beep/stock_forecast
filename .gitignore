@@ -1,0 +1,15 @@
+# Notebooks
+*.ipynb
+stock_notebook.ipynb
+
+# Data
+data/
+results_stock/
+
+# Python
+__pycache__/
+*.pyc
+
+# ML Models
+*.joblib
+*.keras
